@@ -1,0 +1,10 @@
+{
+  "name": "com.simple2d.audio",
+  "version": "1.0.0",
+  "displayName": "Simple2D Audio",
+  "description": "Folder-scanned audio library with a generated AudioId enum and a pooled AudioService for one-shot SFX.",
+  "unity": "7000.0",
+  "author": {
+    "name": "Chainsaw Lab"
+  }
+}
