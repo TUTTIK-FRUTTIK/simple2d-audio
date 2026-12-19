@@ -2,10 +2,6 @@
 
 A small Unity package for 2D audio: a folder-scanned `AudioLibrary`, an auto-generated `AudioId` enum, and a pooled static `AudioService` for one-shot sound effects.
 
-## Requirements
-
-- Unity 7 (`7000.0` or newer)
-
 ## Installation
 
 This package generates and updates files inside its own folder (`Runtime/Generated/AudioId.cs` and its settings/library assets), so it should be installed as an **embedded** package under `Packages/com.simple2d.audio`.
